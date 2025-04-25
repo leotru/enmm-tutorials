@@ -16,7 +16,7 @@ A conceptual and visual introduction to complex analysis techniques used in ENMM
 First set of hands-on exercises exploring Lorentzian profiles, normalization, and analytic continuation in the context of spiking neurons.
 
 ### 📁 `02_exercises.ipynb`
-Focuses on the application of the residue theorem and the derivation of exact expressions for the macroscopic firing rate $ r(t) $ and mean voltage $ v(t) $.
+Focuses on the application of the residue theorem and the derivation of exact expressions for the macroscopic firing rate \( r(t) \) and mean voltage \( v(t) \).
 
 ### 📁 `03_exercises.ipynb`
 Connects the microscopic dynamics of QIF neurons to the macroscopic MPR model using symbolic tools such as SymPy.
