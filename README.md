@@ -41,7 +41,8 @@ $$
 $$
 as well as its extension to networks of excitatory and inhibitory populations.
 
-** Reference **
+**_Reference_**
+
 Montbrió, E., Pazó, D., & Roxin, A. (2015). Macroscopic description for networks of spiking neurons. Physical Review X, 5(2), 021028.
 [https://journals.aps.org/prx/abstract/10.1103/PhysRevX.5.021028]
 
